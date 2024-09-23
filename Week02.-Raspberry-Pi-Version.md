@@ -3,6 +3,7 @@
 * Raspberry Pi 버전별 PCV 변화     
 * Raspberry Pi 버전별 Soc 변화     
 * SSH, PuTTY, VNC    
+* 후기
 - - -
 ### Raspberry Pi VS Ardunino    
 
