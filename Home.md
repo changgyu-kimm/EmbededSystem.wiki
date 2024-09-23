@@ -1,5 +1,5 @@
 ## Embeded System 주차별 보고서 
 - - -
 1주차 : [EmbededSystem Introduction](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week01.-EmbededSystem-Introduction)     
-2주차 :     
+2주차 : [Raspberry Pi ](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week02.-Raspberry-Pi-Introduction)    
 3주차 : [Raspberry Pi Install (Mac)](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week03.-Raspberry-Pi-Install-(-Mac-))     
