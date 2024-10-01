@@ -257,3 +257,19 @@
 
 - - -
 ## Raspberry Pi Practice
+#### Python Practice
+* **라즈베리5는 최신 os를 설치하면 자체적으로 파이썬이 설치되어 있음**     
+
+1. 파이썬 설치.   
+`pi@raspberrypi: ~$ sudo apt-get install python3`        
+`pi@raspberrypi: ~$ sudo apt-get update`      
+`pi@raspberrypi: ~$ sudo apt-get upgrade python3`     
+
+
+![KakaoTalk_Photo_2024-10-01-18-46-49](https://github.com/user-attachments/assets/44750782-8370-4fc3-9582-ce6728a1a691)
+
+2. 라즈베리파이 연결 후 Programming -> Thonny 실행    
+
+![스크린샷 2024-10-01 오후 6 43 48](https://github.com/user-attachments/assets/70e0fd0f-96dd-40cd-a551-f8983f87753d)
+
+3. Thonny 실행 후 코드 입력 -> Run 실행 -> 결과 확인.    
