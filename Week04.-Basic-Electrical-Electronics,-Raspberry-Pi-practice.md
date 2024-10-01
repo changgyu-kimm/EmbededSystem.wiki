@@ -273,3 +273,21 @@
 ![스크린샷 2024-10-01 오후 6 43 48](https://github.com/user-attachments/assets/70e0fd0f-96dd-40cd-a551-f8983f87753d)
 
 3. Thonny 실행 후 코드 입력 -> Run 실행 -> 결과 확인.    
+
+#### LED Practice
+1. 파이썬 실습 코드    
+
+![led1](https://github.com/user-attachments/assets/8d21d185-9263-4c8a-bb52-1231581c54b8)
+
+2. 회로도    
+
+<img width="1110" alt="스크린샷 2024-10-01 오후 7 19 34" src="https://github.com/user-attachments/assets/7c292ce9-ee91-46ae-95d7-46441ee67421">
+
+3. 결과     
+
+https://github.com/user-attachments/assets/5a4cc102-e3ac-43d8-8733-efdff63a78dd
+
+
+![led2](https://github.com/user-attachments/assets/c0a8b185-4fa0-4cf2-b614-d6e9b0315cac)
+
+* 코드 입력에 따라 led on/off 를 확인할 수 있음.
