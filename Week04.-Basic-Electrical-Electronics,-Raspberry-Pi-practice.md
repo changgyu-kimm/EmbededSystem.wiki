@@ -23,6 +23,10 @@
     * SPI
     * UART
 * Raspberry Pi Practice
+    * python
+    * LED
+    * pull-up
+    * pull-down
 - - -
 ## 전자기초 
 #### 전자회로
