@@ -1,6 +1,6 @@
 # 목차
-
-
+* Pull up / Pull down
+* LED Practice
 
 #### LED Practice
 1. 실습 코드    
