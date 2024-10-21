@@ -1,9 +1,12 @@
 # 목차
-* Pull up / Pull down
-* LED Practice
+* Pull up / Pull down 이란?
+* RaspberryPi Practice
+    * LED
+    * Pull up 
+    * Pull down
 - - -
 
-### Pull-up vs Pull-down
+## Pull-up vs Pull-down
 
 | **항목**            | **풀업(Pull-up)**                       | **풀다운(Pull-down)**                   |
 |---------------------|----------------------------------------|-----------------------------------------|
@@ -17,7 +20,11 @@
 
 * **플로팅(floating)현상이란 영어 그래도 떠있는 상태로 신호가 0(LOW)과 1(HIGH) 사이에 애매한 위치에 떠 있기 때문에 발생하는 경우**
 
-#### LED Practice
+- - - 
+
+## RaspberryPi Practice
+
+### LED
 1. 실습 코드    
 
 ![led1](https://github.com/user-attachments/assets/8d21d185-9263-4c8a-bb52-1231581c54b8)
@@ -35,10 +42,7 @@ https://github.com/user-attachments/assets/5a4cc102-e3ac-43d8-8733-efdff63a78dd
 
 * 코드 입력에 따라 led on/off 를 확인할 수 있음.
 
-#### Pull-up / Pull- down Practice
-
-
-#### Pull-up
+### Pull-up
 
 1. 회로도.    
 
@@ -53,7 +57,7 @@ https://github.com/user-attachments/assets/5a4cc102-e3ac-43d8-8733-efdff63a78dd
 https://github.com/user-attachments/assets/6907cd36-61ac-4de8-b9f0-b1254e52087d
 
  
-#### Pull-down
+### Pull-down
 
 1. 회로도    
 
@@ -66,4 +70,3 @@ https://github.com/user-attachments/assets/6907cd36-61ac-4de8-b9f0-b1254e52087d
 3. 결과    
 
 https://github.com/user-attachments/assets/6eb47c8e-1be8-47b8-93f5-295507bfe87a
-- - -
