@@ -76,7 +76,7 @@ python3 -m venv ~/dht11_env
 source ~/dht11_env/bin/activate
 pip3 install adafruit-circuitpython-dht
 ````
-4. pip 설치 
+4. pip 설치     
  sudo python3 -m pip install --force-reinstall adafruit-blinka
 [에러 참조1](https://github.com/adafruit/Adafruit_CircuitPython_NeoPixel/issues/43)
 설치 후 board 에러는 해결. 하지만 다른 오류 발생.
