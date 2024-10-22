@@ -94,3 +94,8 @@ pip3 install adafruit-circuitpython-dht
 * 경고문과 에러가 반복하면서 해결 실패.. 
 
 ### Node - RED 실습
+
+1) Node-RED 설치    
+```
+bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
+```
