@@ -91,7 +91,7 @@ pip3 install adafruit-circuitpython-dht
 <img width="1089" alt="스크린샷 2024-10-23 오전 6 04 03" src="https://github.com/user-attachments/assets/e4db800c-83d3-4fe5-a7e8-a4cd1776a4ba">
 
 * 경고문과 에러가 반복하면서 해결 실패.. 
-
+* 해결법을 더 찾아보며 추후 수정...
 ### Node - RED 실습
 
 1) Node-RED 설치    
