@@ -37,8 +37,9 @@ character set utf8 collate utf_general_ci;
 ![5](https://github.com/user-attachments/assets/df2a8f34-f923-4d4d-9f2e-8d3f32078ecf)
 
 #### DB 접속
+`use [테이블명]` 
 `use raspi_dht11`     
-`use [테이블명]`     
+    
 
 ![6](https://github.com/user-attachments/assets/9a4dd25c-f1c4-4e9e-9e11-93a62f2f90c1)
 
@@ -59,8 +60,9 @@ humidity float);
 ![8](https://github.com/user-attachments/assets/7dd1ad93-a2b3-4a04-a4ae-ab462e136936)
 
 #### 유저생성
-`create user 'rasp_user' identified by '123456789';`     
 `create user '아이디'@'%' identified by '비밀번호';`
+`create user 'rasp_user' identified by '123456789';`     
+
 
 * @뒤에 '%' 는 접속 가능한 ip를 성정하는 것이며,  '%'는 전체 접속을 허용한다는 뜻.
 
@@ -70,8 +72,8 @@ humidity float);
 ![9](https://github.com/user-attachments/assets/e4ec189a-a2ad-43d8-a474-53a156c0f20e)    
 
 #### 권한부여
-`grant all privileges on raspi_dht11.*to 'rasp_user' identified by 123456789;`
-`grant all privileges on [데이터베이스명].*to '[아이디]' identified by [비밀번호];`
+`grant all privileges on [데이터베이스명].*to '[아이디]' identified by [비밀번호];`     
+`grant all privileges on raspi_dht11.*to 'rasp_user' identified by 123456789;`      
 
 ![10](https://github.com/user-attachments/assets/3837cdcc-588f-4377-9627-21eb05b18691)
 
