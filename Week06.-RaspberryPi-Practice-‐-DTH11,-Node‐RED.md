@@ -128,7 +128,7 @@ npm install node-red-node-pi-gpio
 
 ![2](https://github.com/user-attachments/assets/24eaaad3-cb2e-4b56-b7b6-48f3a29413ad)    
 
-#### GPIO LED
+## GPIO LED
 1) node-red를 실행 후 나오는 주소(http://127.0.0.1:1880/) 접속    
 
 ![3](https://github.com/user-attachments/assets/37970457-2d12-4efa-b33e-2914329e628d)     
