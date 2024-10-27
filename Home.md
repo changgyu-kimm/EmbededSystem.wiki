@@ -5,5 +5,5 @@
 3주차(0919) : [Raspberry Pi Install (Mac)](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week03.-Raspberry-Pi-Install-(-Mac-))      
 4주차(0926) : [Basic Electrical Electronics, RaspberryPi Practice](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week04.-Basic-Electrical-Electronics,-Raspberry-Pi-practice)     
 6주차(1010) :  [DTH11,Node-Red](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week06.-RaspberryPi-Practice-%E2%80%90-DTH11,-Node%E2%80%90RED)    
-7주차(1017) :  DTH11 + node Rde + db    
-8주차(1024) :  DTH11 + node Rde + db    
+7주차(1017) :  DTH11 + node Red + db    
+8주차(1024) :  DTH11 + node Red + db    
