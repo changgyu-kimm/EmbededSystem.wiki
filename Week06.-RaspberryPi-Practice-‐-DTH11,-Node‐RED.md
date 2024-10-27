@@ -5,15 +5,20 @@
     * 실습
     * 에러발생
 * Node - RED
-    * Node - RED LED
+    * GPIO LED
 - - -
 
 ### DTH11 실습
 
-* 회로도
-![IMG_4048](https://github.com/user-attachments/assets/3e103c05-750e-44fe-9541-1bdb55a070aa)
+#### 회로도     
 
-* 소스코드
+![dth11 회로도](https://github.com/user-attachments/assets/4fd96da9-3566-4812-bfe4-6280abf72085)
+
+* 온습도 센서 VCC : 1번 핀(3.3v)    
+* 온습도 센서 GND : 6번 핀(Ground)    
+* 온습도 센서 DAT : GPIO 4 (7번 핀)    
+
+#### 소스코드
 ````
 import time
 import board
@@ -49,8 +54,8 @@ sudo python setup.py install
 
 <img width="795" alt="스크린샷 2024-10-23 오전 4 36 44" src="https://github.com/user-attachments/assets/77751403-72fd-4c5e-9575-a5ce91620e38">     
 
-
-### 오류발생 
+---
+#### 오류발생 
 
 <img width="933" alt="스크린샷 2024-10-23 오전 5 07 59" src="https://github.com/user-attachments/assets/1e129d14-acab-4778-a03d-adc93cb0dcec">
 
@@ -90,11 +95,71 @@ pip3 install adafruit-circuitpython-dht
 
 <img width="1089" alt="스크린샷 2024-10-23 오전 6 04 03" src="https://github.com/user-attachments/assets/e4db800c-83d3-4fe5-a7e8-a4cd1776a4ba">
 
-* 경고문과 에러가 반복하면서 해결 실패.. 
-* 해결법을 더 찾아보며 추후 수정...
+7. 해결성공 [참조2](https://github.com/adafruit/Adafruit_Python_DHT)
+```
+sudo apt-get update
+sudo apt-get install python3-pip
+sudo python3 -m pip install --upgrade pip setuptools wheel
+```
+---
+#### 실행 / 결과     
+`python3 simpletest.py`     
+![10](https://github.com/user-attachments/assets/ee503f04-c36d-4514-a1e8-0e9ea4940909)
+
 ### Node - RED 실습
 
 1) Node-RED 설치    
 ```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
 ```
+![1](https://github.com/user-attachments/assets/7e1e4694-f3dd-4fb2-9446-77386f22e251)
+
+2) node-red-gpio 설치
+```
+cd ~/.node-red
+npm install node-red-node-pi-gpio
+```    
+
+![11](https://github.com/user-attachments/assets/54441dd1-18df-40bb-9e3a-8c17ceb6b0fe)
+
+3) node_red 실행    
+`node-red`    
+
+![2](https://github.com/user-attachments/assets/24eaaad3-cb2e-4b56-b7b6-48f3a29413ad)    
+
+#### GPIO LED
+1) node-red를 실행 후 나오는 주소(http://127.0.0.1:1880/) 접속    
+
+![3](https://github.com/user-attachments/assets/37970457-2d12-4efa-b33e-2914329e628d)     
+
+2) iiot2k/node-red-gpiox 설치     
+
+![4](https://github.com/user-attachments/assets/55d1a0d0-9bfb-4725-a258-e69a1e47f3a5)
+
+3) 플로우 구성    
+
+![9](https://github.com/user-attachments/assets/0eb34f38-f5be-4567-bf6b-cf6729385605)
+
+3-1) inject 설정      
+
+![5](https://github.com/user-attachments/assets/b11fa744-7b62-479f-ac4f-df66039430cb)    
+
+![6](https://github.com/user-attachments/assets/77730b27-82ea-4371-9f82-6ebbd1c73848)
+
+* 타입 : boolean
+* 0,1 입력으로 on/off
+
+3-2) rpi-gpio out node 설정    
+
+![7](https://github.com/user-attachments/assets/37e40778-be72-4d8e-b5af-6fb0be1cf36d)     
+
+* pin 32 설정    
+
+3-3) gpio digital output 설정    
+
+![8](https://github.com/user-attachments/assets/fd8989e3-5cac-411c-bc89-7174af010c59)    
+
+#### 실행 결과
+
+https://github.com/user-attachments/assets/b94476bd-20b7-4e29-bd14-ea4b3621e511
+
