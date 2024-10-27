@@ -4,6 +4,6 @@
 2주차(0912) : [Raspberry Pi Version ](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week02.-Raspberry-Pi-Version)       
 3주차(0919) : [Raspberry Pi Install (Mac)](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week03.-Raspberry-Pi-Install-(-Mac-))      
 4주차(0926) : [Basic Electrical Electronics, RaspberryPi Practice](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week04.-Basic-Electrical-Electronics,-Raspberry-Pi-practice)     
-6주차(1010) :      
+6주차(1010) :  [RaspbeeryPi LED Practice](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week06.-RaspbeeryPi-LED-Practice)    
 7주차(1017) :  [DHT11,Node-Red](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week07.-RaspberryPi-Practice-%E2%80%90-DTH11,-Node%E2%80%90RED)    
 8주차(1024) :  DTH11 + node Red + db    
