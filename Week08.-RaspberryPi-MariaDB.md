@@ -59,12 +59,19 @@ humidity float);
 ![8](https://github.com/user-attachments/assets/7dd1ad93-a2b3-4a04-a4ae-ab462e136936)
 
 #### 유저생성
-`create user 'rasp_user' identified by '123456789';`
+`create user 'rasp_user' identified by '123456789';`     
+`create user '아이디'@'%' identified by '비밀번호';`
+
+* @뒤에 '%' 는 접속 가능한 ip를 성정하는 것이며,  '%'는 전체 접속을 허용한다는 뜻.
+
+* 만약 'localhost' 이면 로컬에서만 접속 가능.
+
 
 ![9](https://github.com/user-attachments/assets/e4ec189a-a2ad-43d8-a474-53a156c0f20e)    
 
 #### 권한부여
 `grant all privileges on raspi_dht11.*to 'rasp_user' identified by 123456789;`
+`grant all privileges on [데이터베이스명].*to '[아이디]' identified by [비밀번호];`
 
 ![10](https://github.com/user-attachments/assets/3837cdcc-588f-4377-9627-21eb05b18691)
 
@@ -92,3 +99,5 @@ humidity float);
 `select * from collect_data_red;`
 
 ![15](https://github.com/user-attachments/assets/38dad5e5-a76e-4231-9431-9d42845e0c45)
+
+- - -
