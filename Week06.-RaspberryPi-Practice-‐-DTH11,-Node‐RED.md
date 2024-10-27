@@ -8,7 +8,7 @@
     * GPIO LED
 - - -
 
-### DTH11 실습
+## DTH11 실습
 
 #### 회로도     
 
@@ -106,7 +106,8 @@ sudo python3 -m pip install --upgrade pip setuptools wheel
 `python3 simpletest.py`     
 ![10](https://github.com/user-attachments/assets/ee503f04-c36d-4514-a1e8-0e9ea4940909)
 
-### Node - RED 실습
+- - -
+## Node - RED 실습
 
 1) Node-RED 설치    
 ```
