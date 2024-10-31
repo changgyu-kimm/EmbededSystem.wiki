@@ -1,6 +1,6 @@
 # 목차
 * MariaDB 설치
-
+* Node_Red 연결
 - - - 
 #### MariaDB Install
 `sudo apt-get install mariadb-server`    
@@ -102,4 +102,28 @@ humidity float);
 
 ![15](https://github.com/user-attachments/assets/38dad5e5-a76e-4231-9431-9d42845e0c45)
 
-- - -
+## Node_Red 연결
+
+1) MySQL 노드 설치
+    * 팔렛트 -> 설치가능한 노드 -> node-red-node-mysql 설치     
+
+2) 데이터베이스 연결 설정     
+
+![006](https://github.com/user-attachments/assets/51d8af26-aaa2-454f-9574-44f8d4d44ba4)
+
+3) 구조도     
+
+![005](https://github.com/user-attachments/assets/d8b99508-7f7b-4450-8949-7cabcea2a7d6)
+
+4) function 설정     
+```
+msg.topic = "INSERT INTO collect_data_red (temp_c, temp_f, humidity) VALUES (?, ?, ?)";
+msg.payload = [msg.payload.temp_c, msg.payload.humidity, msg.payload.temp_f];
+return msg;
+```
+5) 데이터 확인     
+
+![007](https://github.com/user-attachments/assets/a9fe3e43-153d-482b-aac2-00305c37b571)
+
+* 연결은 확인했지만 데이터가 넘어오는 과정에서 오류가 발생하여 NULL 반환. 
+* 추후 업데이트 예정.
