@@ -4,8 +4,9 @@
     * 소스코드
     * 실습
     * 에러발생
-* Node - RED
+* Node-Red
     * GPIO LED
+* Node-Red Dashboard
 - - -
 
 ## DTH11 실습
@@ -163,4 +164,37 @@ npm install node-red-node-pi-gpio
 #### 실행 결과
 
 https://github.com/user-attachments/assets/b94476bd-20b7-4e29-bd14-ea4b3621e511
+
+## Node-Red DashBoard
+1) 라이브러리 설치     
+
+* Dashboard 노드 설치     
+`node-red-dashboard`
+
+* DHT 센서 라이브러리 설치     
+```
+sudo npm install --unsafe-perm -g node-dht-sensor
+sudo npm install --unsafe-perm -g node-red-contrib-dht-sensor
+```
+
+2) DHT 노드 구성    
+
+![001](https://github.com/user-attachments/assets/0de2f9ba-037c-4b65-912e-d4c85a1325b2)    
+
+3) 디버그 노드 구현    
+
+![003](https://github.com/user-attachments/assets/f4f4e588-c5a2-45d7-9d93-2a00a62e4373)     
+
+4) 게이지 노드 구현    
+
+![004](https://github.com/user-attachments/assets/88bb256e-88a3-4a06-b4d4-b9d9fab1c355)
+
+4-1) function 설정     
+```
+msg.payload = msg.humidity;
+return msg;
+```
+5) 구현     
+
+![002](https://github.com/user-attachments/assets/f726d335-c651-4464-ba91-78b7137b4e5d)
 
