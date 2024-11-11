@@ -12,8 +12,8 @@
 * 8주차(1024) :  [MariaDB](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week08.-RaspberryPi-MariaDB#%EC%83%9D%EC%84%B1%ED%95%9C-%EC%9C%A0%EC%A0%80%EB%A1%9C-db%EC%A0%91%EC%86%8D)     
 * 9주차(1031) : [usbCamera](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week09.-RaspberryPi-_-usbcamera-practice)    
 * 10주차(1107) : [Network,  Port Forwarding](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week10.-Network,--Port-Forwarding)     
-* 11주차
-* 12주차
-* 13주차
-* 14주차
-* 15주차
+* 11주차(1114) :
+* 12주차(1121) :
+* 13주차(1128) :
+* 14주차(1205) :
+* 15주차(1213) :
