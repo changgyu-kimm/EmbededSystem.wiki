@@ -10,11 +10,17 @@
 
 ### 라이브러리 설치
 
-* DHT11 라이브러리
-`pip install Adafruit_DHT`
+* DHT11 라이브러리     
+`git clone https://github.com/adafruit/Adafruit_Python_DHT.git`     
+`cd Adafruit_Python_DHT`    
+`sudo python setup.py install`    
 
-* BMP 280 라이브러리
-`pip install adafruit-circuitpython-bmp280`
+* BMP 280 라이브러리     
+`git clone https://github.com/adafruit/Adafruit_CircuitPython_BMP280.git`    
+`cd Adafruit_CircuitPython_BMP280`    
+`pip install -r requirements.txt`    
+`sudo python3 setup.py install`    
+
 
 ### Python3 코드
 * DHT11
