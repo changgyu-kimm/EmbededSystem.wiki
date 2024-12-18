@@ -128,5 +128,7 @@ while True:
 
 ### 결과화면
 * VNC를 통해 라즈베리 파이에 연결 실패 현상에 의해 프로젝트를 진행하지 못했다
+
+
 https://github.com/user-attachments/assets/db3faea7-dd76-4b5c-bd45-4a2d3177bdd0
 
