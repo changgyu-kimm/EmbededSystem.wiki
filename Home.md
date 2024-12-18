@@ -13,7 +13,3 @@
 * 9주차(1031) : [usbCamera](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week09.-RaspberryPi-_-usbcamera-practice)    
 * 10주차(1107) : [Network,  Port Forwarding](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week10.-Network,--Port-Forwarding)     
 * 11주차(1114) : [AIoT](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week11.AIoT)     
-* 12주차(1121) : 
-* 13주차(1128) : 
-* 14주차(1205) : 
-* 15주차(1212) : 
