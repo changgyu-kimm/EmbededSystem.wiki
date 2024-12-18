@@ -127,8 +127,8 @@ while True:
 ```
 
 ### 결과화면
-* VNC를 통해 라즈베리 파이에 연결 실패 현상에 의해 프로젝트를 진행하지 못했다
-
+* VNC를 통해 라즈베리 파이에 연결 실패 현상에 의해 프로젝트를 진행하지 못했다.    
+  sd 카드를 초기화하고 처음부터 다시 해보려고 시도하였지만 결과는 동일하였다.
 
 https://github.com/user-attachments/assets/db3faea7-dd76-4b5c-bd45-4a2d3177bdd0
 
