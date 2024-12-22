@@ -1,7 +1,7 @@
 ## Embeded System 주차별 보고서 
 - - -
 - Project 계획서1 : [Project 계획서1 _ 기상관측](https://github.com/changgyu-kimm/EmbededSystem/wiki/Project-계획서1-_-기상-관측)     
-- Project 계획서2 : [Project 계획서2 _ 미니농장](https://github.com/changgyu-kimm/EmbededSystem/wiki/Project-계획서2_-스마트-미니-농장)
+- Project 계획서2 : [Project 계획서2 _ 스마트 알림 시계](https://github.com/changgyu-kimm/EmbededSystem/wiki/Project-계획서2_-스마트-알림-시계)
 - Project : [Project_기상관측](https://github.com/changgyu-kimm/EmbededSystem/wiki/Project_기상관측)
 - - -
 * 1주차(0905) : [EmbededSystem Introduction](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week01.-EmbededSystem-Introduction)      
