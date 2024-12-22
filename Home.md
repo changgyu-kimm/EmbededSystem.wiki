@@ -3,7 +3,7 @@
 - Project 계획서1 : [Project 계획서1 _ 기상관측](https://github.com/changgyu-kimm/EmbededSystem/wiki/Project-계획서1-_-기상-관측)     
 - Project 계획서2 : [Project 계획서2 _ 스마트 알림 시계](https://github.com/changgyu-kimm/EmbededSystem/wiki/Project-계획서2_-스마트-알림-시계)
 - Project : [기상관측](https://github.com/changgyu-kimm/EmbededSystem/wiki/Project01_기상관측)    
-- Project : 
+- Project : [스마트 알림 시계](https://github.com/changgyu-kimm/EmbededSystem/wiki/Project02_스마트-알림-시계)
 - - -
 * 1주차(0905) : [EmbededSystem Introduction](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week01.-EmbededSystem-Introduction)      
 * 2주차(0912) : [Raspberry Pi Version ](https://github.com/changgyu-kimm/EmbededSystem/wiki/Week02.-Raspberry-Pi-Version)       
